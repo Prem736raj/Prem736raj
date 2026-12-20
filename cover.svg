@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 275" width="1200" height="275" role="img"><title>Prem Raj · Android and web developer</title>
+<rect width="1200" height="275" rx="26" fill="#2247cd"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#fffdf6">
+<text x="65" y="77" font-size="22" font-weight="700" letter-spacing="4" fill="#bcff95">ANDROID   /   WEB   /   LOCAL AI</text>
+<text x="60" y="188" font-size="109" letter-spacing="-5" font-weight="700">Prem Raj</text>
+<path d="M68 218Q194 201 490 217" fill="none" stroke="#baff8a" stroke-width="6" stroke-linecap="round"/></g>
+<g transform="translate(703 8)"><g stroke-linecap="round" stroke-linejoin="round">
+ <path d="M5 226H90 Q119 226 119 198V78Q119 30 167 30H303Q353 30 353 80V182Q353 223 390 223H440" stroke="#9fbaf8" stroke-width="3" fill="none" stroke-dasharray="6 10"/>
+ <g transform="translate(190,24) rotate(10 86 100)"><path d="M0 15Q0 0 15 0H120L173 53V177Q173 192 158 192H15Q0 192 0 177Z" fill="#fff9e9"/>
+ <path d="M120 0V39Q120 53 134 53H173Z" fill="#adbeff"/>
+ <path d="M34 52H87M34 86H137M34 113H123M34 140H87" stroke="#263357" stroke-width="10"/></g>
+ <g transform="translate(10 3) rotate(-9 105 100)"><rect x="10" y="29" width="181" height="139" rx="36" fill="#baff8a"/><rect x="38" y="91.0" width="8" height="14" rx="4" fill="#123b31"/><rect x="52" y="83.5" width="8" height="29" rx="4" fill="#123b31"/><rect x="66" y="73.0" width="8" height="50" rx="4" fill="#123b31"/><rect x="80" y="87.0" width="8" height="22" rx="4" fill="#123b31"/><rect x="94" y="62.0" width="8" height="72" rx="4" fill="#123b31"/><rect x="108" y="52.0" width="8" height="92" rx="4" fill="#123b31"/><rect x="122" y="73.0" width="8" height="50" rx="4" fill="#123b31"/><rect x="136" y="84.0" width="8" height="28" rx="4" fill="#123b31"/><rect x="150" y="92.0" width="8" height="12" rx="4" fill="#123b31"/></g>
+ <g transform="translate(335,174) rotate(8)"><circle r="56" fill="#ffaf83"/>
+ <path d="M-22 -2V-8A22 22 0 0 1 22 -8V-2L28 11H-28Z" fill="#351f3a"/>
+ <path d="M-8 19Q0 33 8 19Z" fill="#351f3a"/>
+ <circle cx="20" cy="-24" r="10" fill="#fff5e3" stroke="#ffaf83" stroke-width="4"/></g></g></g></svg>
